@@ -14,7 +14,7 @@ from playwright.sync_api import sync_playwright
 # =====================================================================
 # TOP CONFIGURATION — SESSION ID, ALLOWED USERS, GC THREADS & KEYS
 # =====================================================================
-SESSION_ID = os.getenv("SESSION_ID", "").strip()
+SESSION_ID = os.getenv("80440208283%3A6YjPi5dnVTN5pl%3A0%3AAYkX5entlyFckajbsIJ0EmPDmyLjMVv1eDWTXLacWA", "").strip()
 
 # Both listed accounts are permanent bot owners.
 OWNER_USERNAMES = {

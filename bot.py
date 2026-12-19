@@ -25,7 +25,6 @@ ALLOWED_USERNAMES = {
     u.strip().lstrip("@").lower()
     for u in [
         "itzalone5106",
-        "lz2a6",
         "rehaxn11",
     ]
     + [x.strip().lstrip("@").lower() for x in os.getenv("ALLOWED_USERNAMES", "").split(",") if x.strip()]

@@ -36,7 +36,7 @@ BLOCK_ERRORS = (ClientForbiddenError, ClientThrottledError, FeedbackRequired, Pl
 # 1) MAIN CONFIGURATION — EDIT THIS SECTION
 # ============================================================================
 
-SESSION_ID = os.getenv("SESSION_ID", "64827159716%3AS2ibmco5jDHew7%3A6%3AAYmxp0GVk4DMI0dbubnG1SIjjeCMaw6R0uXZ2n_cQw").strip() # Paste your own session ID here locally. Never share it.
+SESSION_ID = os.getenv("SESSION_ID", "33663276410%3Ajk1vnwm7iKhx56%3A9%3AAYlBtnjvtXaZ-RZgNoxLdKTxhg9Gg83dB2CqjZWRkA").strip() # Paste your own session ID here locally. Never share it.
 # Paste your OpenAI API key between the quotes of the second "", or set the env variable.
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY", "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").strip()
 AI_MODEL = "gpt-6-luna"
